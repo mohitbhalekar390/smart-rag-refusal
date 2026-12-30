@@ -26,7 +26,6 @@ if query:
         with st.expander("Retrieved sources"):
             for s in sources:
                 st.write(f"**{s.source}:** {s.text}")
-```[cite: 6, 7]
 
 ### Run Karun Paha (Local)
 ```bash
