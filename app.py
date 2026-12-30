@@ -26,8 +26,3 @@ if query:
         with st.expander("Retrieved sources"):
             for s in sources:
                 st.write(f"**{s.source}:** {s.text}")
-
-### Run Karun Paha (Local)
-```bash
-pip install -r requirements.txt
-streamlit run app.py
